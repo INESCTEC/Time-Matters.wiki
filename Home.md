@@ -16,7 +16,7 @@ In particular, we will explore:
 * [[How to use Time-Matters SingleDoc|How-to-use-Time-Matters-SingleDoc]]
 * [[How to use Time-Matters MultipleDocs|How-to-use-Time-Matters-MultipleDocs]]
 
-Please refer to this [[link|API]] if you want to consume Time-Matters results through the API.
+Please refer to this [[link|API]] if you want to consume Time-Matters results through the API or to these [[link|Docker]] should you want to play with Time-Matters through the Docker image.
 
 Cite this software whenever appropriate. See how in [[Publications|Publications]] wiki.
 
